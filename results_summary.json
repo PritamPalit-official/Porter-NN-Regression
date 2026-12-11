@@ -1,0 +1,34 @@
+{
+  "raw_rows": 175777,
+  "raw_cols": 14,
+  "engineered_rows": 175777,
+  "neg_rows_removed": 90,
+  "isolation_forest_outliers_removed": 3514,
+  "clean_rows": 172173,
+  "train_rows": 137738,
+  "test_rows": 34435,
+  "epochs_trained": 30,
+  "best_val_loss": 0.12532685697078705,
+  "random_forest_metrics": {
+    "MSE": 4.009529147460258,
+    "RMSE": 2.0023808697298966,
+    "MAE": 1.4596814690440465,
+    "MAPE_pct": 3.175514426206192,
+    "R2": 0.9514553491719293
+  },
+  "neural_network_metrics": {
+    "MSE": 0.12651432873950938,
+    "RMSE": 0.3556885277029741,
+    "MAE": 0.2919883588998882,
+    "MAPE_pct": 0.6588196577779368,
+    "R2": 0.9984682505881526
+  },
+  "top_rf_features": {
+    "total_outstanding_orders": 0.261,
+    "estimated_store_to_consumer_driving_duration": 0.2237,
+    "total_onshift_dashers": 0.1638,
+    "subtotal": 0.1131,
+    "order_hour": 0.0882,
+    "market_id": 0.0704
+  }
+}
