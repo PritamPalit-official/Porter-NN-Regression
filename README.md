@@ -9,6 +9,8 @@
 
 End-to-end intra-city food & restaurant delivery ETA prediction case study built on **175,777 historical Porter deliveries**, comparing a **Random Forest Regressor** baseline against a scaled **Multi-Layer Perceptron (MLP) Neural Network**.
 
+
+**Live Streamlit App:** [https://pritampalit-official-porter-nn-regression-app-li6pat.streamlit.app/](https://pritampalit-official-porter-nn-regression-app-li6pat.streamlit.app/)
 </div>
 
 ---
